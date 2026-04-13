@@ -1,0 +1,46 @@
+ClawOnDuty Proprietary License
+Version 1.0
+Date: 2026-04-13
+
+Copyright (c) 2026 ClawOnDuty contributors and rights holders.
+All rights reserved.
+
+1. Scope
+
+This repository, its release artifacts, documents, bundled companion artifacts, and
+related materials are proprietary and closed-source unless a separate written agreement
+states otherwise.
+
+2. Limited Permission For Personal Users
+
+An individual person may use, study, and exchange this software only for personal,
+non-commercial learning and communication purposes.
+
+3. Enterprise And Organizational Restriction
+
+Any enterprise, company, government body, school, laboratory, non-profit organization,
+or other institution must obtain prior written authorization before using this software.
+
+4. Redistribution Restriction
+
+You may not copy, publish, redistribute, repackage, bundle, transmit, lease, sell, or
+otherwise provide this software or its artifacts to any third party unless separately
+authorized in writing by the rights holder.
+
+5. Third-Party Software
+
+Third-party components remain subject to their own license terms. See
+THIRD-PARTY-NOTICES.txt for traceability information.
+
+6. Reservation Of Rights
+
+All rights not expressly granted are reserved.
+
+7. No Warranty
+
+THIS SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+
+Chinese summary:
+本仓库及其发布产物按闭源专有软件管理。
+仅允许个人用户用于非商业的学习与交流。
+企业或机构未经书面授权不得使用。

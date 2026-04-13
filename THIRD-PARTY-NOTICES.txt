@@ -1,0 +1,21 @@
+ClawOnDuty Third-Party Notices
+Date: 2026-04-13
+
+This public distribution repository does not contain source code, but the distributed
+artifacts depend on third-party software used by the private build pipeline and the
+bundled companion extension.
+
+Traceability is maintained from the original release build metadata and lockfiles used
+to produce the official artifacts.
+
+Third-party components remain under their own licenses. ClawOnDuty's proprietary license
+does not replace or narrow third-party license obligations.
+
+Representative dependency groups include:
+
+- TypeScript toolchain dependencies
+- VS Code extension packaging dependencies
+- esbuild, rollup, vite, and vitest related packages
+- extension publishing and signing helper packages
+
+For legal review or enterprise licensing inquiries, contact the rights holder before use.

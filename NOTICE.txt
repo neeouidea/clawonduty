@@ -1,0 +1,11 @@
+ClawOnDuty Notice
+Date: 2026-04-13
+
+This repository distributes closed-source proprietary release materials for ClawOnDuty.
+
+Personal users are limited to non-commercial learning and exchange.
+Enterprise or organizational use requires prior written authorization.
+Redistribution, repackaging, and commercial use are prohibited unless separately authorized.
+
+See LICENSE.txt for the governing terms.
+See THIRD-PARTY-NOTICES.txt for third-party dependency traceability.
