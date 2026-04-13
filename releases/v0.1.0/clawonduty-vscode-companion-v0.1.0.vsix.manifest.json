@@ -1,0 +1,12 @@
+﻿{
+    "version":  "0.1.0",
+    "artifact":  "clawonduty-vscode-companion-v0.1.0.vsix",
+    "created_at":  "2026-04-13T15:23:35.3067005Z",
+    "source_root":  "vscode-companion",
+    "package_type":  "vsix",
+    "distribution_role":  "bundled_component",
+    "publication_boundary":  "private_bundle_only",
+    "payload_contract":  "compiled_extension_only",
+    "install_command":  "code.cmd --install-extension \u003cpath-to-vsix\u003e --force",
+    "checksum_file":  "clawonduty-vscode-companion-v0.1.0.vsix.sha256"
+}
